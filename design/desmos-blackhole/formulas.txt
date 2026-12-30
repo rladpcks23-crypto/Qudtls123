@@ -1,0 +1,84 @@
+U\left(r,a\right)=\left(2+r\left(0.97\cos\left(a\right)+0.065\sin\left(a\right)\right),2.7+r\left(-0.242\cos\left(a\right)+0.262\sin\left(a\right)\right)\right)
+S_{k}=\left[0...47\right]
+C_{sky}=\operatorname{rgb}\left(5+0.028S_{k}^{2},5+0.006S_{k}^{2},20+1.25S_{k}\right)
+\operatorname{polygon}\left(\left(-17,9.3-0.28S_{k}\right),\left(17,9.3-0.28S_{k}\right),\left(17,8.95-0.28S_{k}\right),\left(-17,8.95-0.28S_{k}\right)\right)
+N_{s}=2.8+15\operatorname{random}\left(260,11\right)
+A_{s}=6.283\operatorname{random}\left(260,12\right)
+L_{s}=0.05+0.3\operatorname{random}\left(260,13\right)
+B_{s}=0.25+0.75\operatorname{random}\left(260,14\right)^{2}
+C_{star}=\operatorname{rgb}\left(150B_{s}+40,170B_{s}+30,255B_{s}\right)
+\left(2+N_{s}\cos\left(A_{s}+tL_{s}\right),2.7+N_{s}\sin\left(A_{s}+tL_{s}\right)\right)
+\left(-16+32\operatorname{random}\left(120,3\right),-3+12\operatorname{random}\left(120,8\right)\right)
+\left(x-\left(2\right)\right)^{2}+\left(y-\left(2.7\right)\right)^{2}\le \left(9\cdot \frac{\left(\left[1...24\right]\right)}{24}\right)^{2}
+\left(x-\left(2\right)\right)^{2}+\left(y-\left(2.7\right)\right)^{2}\le \left(5\cdot \frac{\left(\left[1...18\right]\right)}{18}\right)^{2}
+\operatorname{polygon}\left(\left(2.3-0.13\cdot 0.15,3.7\right),\left(2.3+0.13\cdot 0.15,3.7\right),\left(4.1+0.13,11\right),\left(4.1-0.13,11\right)\right)
+\operatorname{polygon}\left(\left(1.75-0.13\cdot 0.15,1.7\right),\left(1.75+0.13\cdot 0.15,1.7\right),\left(0.43+0.13\cdot 0.7,-3.6\right),\left(0.43-0.13\cdot 0.7,-3.6\right)\right)
+\operatorname{polygon}\left(\left(2.3-0.26\cdot 0.15,3.7\right),\left(2.3+0.26\cdot 0.15,3.7\right),\left(4.1+0.26,11\right),\left(4.1-0.26,11\right)\right)
+\operatorname{polygon}\left(\left(1.75-0.26\cdot 0.15,1.7\right),\left(1.75+0.26\cdot 0.15,1.7\right),\left(0.43+0.26\cdot 0.7,-3.6\right),\left(0.43-0.26\cdot 0.7,-3.6\right)\right)
+\operatorname{polygon}\left(\left(2.3-0.39\cdot 0.15,3.7\right),\left(2.3+0.39\cdot 0.15,3.7\right),\left(4.1+0.39,11\right),\left(4.1-0.39,11\right)\right)
+\operatorname{polygon}\left(\left(1.75-0.39\cdot 0.15,1.7\right),\left(1.75+0.39\cdot 0.15,1.7\right),\left(0.43+0.39\cdot 0.7,-3.6\right),\left(0.43-0.39\cdot 0.7,-3.6\right)\right)
+\operatorname{polygon}\left(\left(2.3-0.52\cdot 0.15,3.7\right),\left(2.3+0.52\cdot 0.15,3.7\right),\left(4.1+0.52,11\right),\left(4.1-0.52,11\right)\right)
+\operatorname{polygon}\left(\left(1.75-0.52\cdot 0.15,1.7\right),\left(1.75+0.52\cdot 0.15,1.7\right),\left(0.43+0.52\cdot 0.7,-3.6\right),\left(0.43-0.52\cdot 0.7,-3.6\right)\right)
+\operatorname{polygon}\left(\left(2.3-0.65\cdot 0.15,3.7\right),\left(2.3+0.65\cdot 0.15,3.7\right),\left(4.1+0.65,11\right),\left(4.1-0.65,11\right)\right)
+\operatorname{polygon}\left(\left(1.75-0.65\cdot 0.15,1.7\right),\left(1.75+0.65\cdot 0.15,1.7\right),\left(0.43+0.65\cdot 0.7,-3.6\right),\left(0.43-0.65\cdot 0.7,-3.6\right)\right)
+\operatorname{polygon}\left(\left(2.3-0.78\cdot 0.15,3.7\right),\left(2.3+0.78\cdot 0.15,3.7\right),\left(4.1+0.78,11\right),\left(4.1-0.78,11\right)\right)
+\operatorname{polygon}\left(\left(1.75-0.78\cdot 0.15,1.7\right),\left(1.75+0.78\cdot 0.15,1.7\right),\left(0.43+0.78\cdot 0.7,-3.6\right),\left(0.43-0.78\cdot 0.7,-3.6\right)\right)
+\operatorname{polygon}\left(\left(2.3-0.91\cdot 0.15,3.7\right),\left(2.3+0.91\cdot 0.15,3.7\right),\left(4.1+0.91,11\right),\left(4.1-0.91,11\right)\right)
+\operatorname{polygon}\left(\left(1.75-0.91\cdot 0.15,1.7\right),\left(1.75+0.91\cdot 0.15,1.7\right),\left(0.43+0.91\cdot 0.7,-3.6\right),\left(0.43-0.91\cdot 0.7,-3.6\right)\right)
+\operatorname{polygon}\left(\left(2.3-1.04\cdot 0.15,3.7\right),\left(2.3+1.04\cdot 0.15,3.7\right),\left(4.1+1.04,11\right),\left(4.1-1.04,11\right)\right)
+\operatorname{polygon}\left(\left(1.75-1.04\cdot 0.15,1.7\right),\left(1.75+1.04\cdot 0.15,1.7\right),\left(0.43+1.04\cdot 0.7,-3.6\right),\left(0.43-1.04\cdot 0.7,-3.6\right)\right)
+\operatorname{polygon}\left(\left(2.3-1.17\cdot 0.15,3.7\right),\left(2.3+1.17\cdot 0.15,3.7\right),\left(4.1+1.17,11\right),\left(4.1-1.17,11\right)\right)
+\operatorname{polygon}\left(\left(1.75-1.17\cdot 0.15,1.7\right),\left(1.75+1.17\cdot 0.15,1.7\right),\left(0.43+1.17\cdot 0.7,-3.6\right),\left(0.43-1.17\cdot 0.7,-3.6\right)\right)
+\operatorname{polygon}\left(\left(2.3-0.07\cdot 0.15,3.7\right),\left(2.3+0.07\cdot 0.15,3.7\right),\left(4.1+0.07,11\right),\left(4.1-0.07,11\right)\right)
+\operatorname{polygon}\left(\left(1.75-0.07\cdot 0.15,1.7\right),\left(1.75+0.07\cdot 0.15,1.7\right),\left(0.43+0.07\cdot 0.7,-3.6\right),\left(0.43-0.07\cdot 0.7,-3.6\right)\right)
+\left(2+0.242\left(1+7.5t\right)+\left(0.12+0.5t\right)\left(\left[-2,-1,1,2\right]\right)\cdot 0.5\sin\left(15t+2.1\left(\left[-2,-1,1,2\right]\right)\right),2.7+0.97\left(1+7.5t\right)\right)
+n=\left[0...109\right]
+q=\frac{n}{109}
+r_{n}=2.35+7.4q^{1.15}
+b=\left(1-q\right)^{0.55}\left(0.5+0.5\operatorname{random}\left(110,7\right)\right)+0.05
+C_{disk}=\operatorname{rgb}\left(255b^{0.4}\left(1-0.45q^{3}\right),225b^{1.1}\left(1-q\right)^{0.7}+20q,60+150q^{0.8}+110b\left(1-q\right)^{4}-70\left(1-q\right)^{2}b\right)
+O_{d}=0.95\left(1-q^{3}\right)\left(0.55+0.45\operatorname{random}\left(110,9\right)\right)+0.02
+U\left(r_{n}\left(1+0.012\sin\left(3\left(0+3.1416t\right)+9q\right)\right),0+\frac{0.1}{r_{n}}+\left(3.1416-\frac{0.2}{r_{n}}\right)t\right)
+m=\left[0...17\right]
+C_{halo}=\operatorname{rgb}\left(255-3m,214-9.5m,150-1.5m\right)
+\left(2+\left(1.98+0.045m\right)\cos\left(6.2832t\right),2.7+\left(1.98+0.045m\right)\sin\left(6.2832t\right)\right)
+\left(x-2\right)^{2}+\left(y-2.7\right)^{2}\le 3.8
+\left(2+1.96\cos\left(6.2832t\right),2.7+1.96\sin\left(6.2832t\right)\right)
+\left(2+1.96\cos\left(6.2832t\right),2.7+1.96\sin\left(6.2832t\right)\right)
+U\left(r_{n}\left(1+0.012\sin\left(3\left(3.1416+3.1416t\right)+9q\right)\right),3.1416+\frac{0.1}{r_{n}}+\left(3.1416-\frac{0.2}{r_{n}}\right)t\right)
+U\left(2.35+0.09\left(\left[0...16\right]\right),2.5+0.06\left(\left[0...16\right]\right)+\left(2.4-0.1\left(\left[0...16\right]\right)\right)t\right)
+R_{d}=2.4+7\operatorname{random}\left(420,51\right)^{1.3}
+A_{d}=6.283\operatorname{random}\left(420,52\right)
+U\left(R_{d},A_{d}\right)\left\{\sin\left(A_{d}\right)<0.1\right\}
+R_{e}=8.6+4.5\operatorname{random}\left(170,53\right)
+A_{e}=6.283\operatorname{random}\left(170,54\right)
+U\left(R_{e},A_{e}\right)
+\operatorname{polygon}\left(\operatorname{join}\left(\left[\left(-17,-3.7\right)\right],\left[\left(0.2i,-3.6+\left(2.3\right)\left(0.12+\left(\frac{0.2i-1}{14}\right)^{2}\right)\left(1+0.5\sin\left(1.1\cdot 0.2i\right)+0.3\sin\left(1.1\cdot 0.47i+1\right)+0.22\operatorname{abs}\left(\sin\left(1.1\cdot 1.1i\right)\right)\right)\right)\operatorname{for}i=\left[-85...85\right]\right],\left[\left(17,-3.7\right)\right]\right)\right)
+\operatorname{polygon}\left(\operatorname{join}\left(\left[\left(-17,-3.7\right)\right],\left[\left(0.2i,-3.6+\left(1.5\right)\left(0.12+\left(\frac{0.2i-1}{14}\right)^{2}\right)\left(1+0.5\sin\left(1.9\cdot 0.2i\right)+0.3\sin\left(1.9\cdot 0.47i+1\right)+0.22\operatorname{abs}\left(\sin\left(1.9\cdot 1.1i\right)\right)\right)\right)\operatorname{for}i=\left[-85...85\right]\right],\left[\left(17,-3.7\right)\right]\right)\right)
+\operatorname{polygon}\left(\operatorname{join}\left(\left[\left(-17,-3.7\right)\right],\left[\left(0.2i,-3.6+\left(0.8\right)\left(0.12+\left(\frac{0.2i-1}{14}\right)^{2}\right)\left(1+0.5\sin\left(2.9\cdot 0.2i\right)+0.3\sin\left(2.9\cdot 0.47i+1\right)+0.22\operatorname{abs}\left(\sin\left(2.9\cdot 1.1i\right)\right)\right)\right)\operatorname{for}i=\left[-85...85\right]\right],\left[\left(17,-3.7\right)\right]\right)\right)
+\operatorname{polygon}\left(\left(-17,-3.6\right),\left(17,-3.6\right),\left(17,-10\right),\left(-17,-10\right)\right)
+z=\left[0...21\right]
+\operatorname{polygon}\left(\left(-17,-3.6\right),\left(17,-3.6\right),\left(17,-3.6-0.15z\right),\left(-17,-3.6-0.15z\right)\right)
+Y_{w}=5.6\operatorname{random}\left(520,61\right)^{1.5}
+X_{w}=\left(\operatorname{random}\left(520,62\right)+\operatorname{random}\left(520,63\right)+\operatorname{random}\left(520,64\right)-1.5\right)\left(9+0.6Y_{w}\right)
+L_{w}=\left(0.12+0.22Y_{w}\right)\left(0.4+\operatorname{random}\left(520,65\right)\right)
+K_{w}=\frac{1}{1+0.06X_{w}^{2}}
+C_{w}=\operatorname{rgb}\left(110+145K_{w},45+165K_{w}^{1.6},140+20K_{w}\right)
+\left(1.4+X_{w}+L_{w}\left(2t-1\right),-3.65-Y_{w}+0.02\sin\left(9t\right)\right)
+Y_{j}=5.4\operatorname{random}\left(90,71\right)
+\left(0.43+0.5\left(\operatorname{random}\left(90,72\right)-0.5\right)\left(1+0.5Y_{j}\right)+\left(0.15+0.12Y_{j}\right)\left(2t-1\right),-3.65-Y_{j}\right)
+\left(-17+34t,-3.6\right)
+\left(x-\left(0.43\right)\right)^{2}+\left(y-\left(-3.6\right)\right)^{2}\le \left(1.5\cdot \frac{\left(\left[1...10\right]\right)}{10}\right)^{2}
+g=\left[1...34\right]
+R_{g}=5.2+0.24g
+T_{g}=3.05+0.021g+0.35\left(\operatorname{random}\left(34,81\right)-0.5\right)
+s=\left(0.05+0.2\operatorname{random}\left(34,82\right)^{2}\right)\left(0.4+0.03g\right)
+X_{g}=2+R_{g}\cos\left(T_{g}\right)
+Y_{g}=2.7+0.72R_{g}\sin\left(T_{g}\right)
+\operatorname{polygon}\left(\left(X_{g}-s,Y_{g}-0.2s\right),\left(X_{g}-0.2s,Y_{g}+1.1s\right),\left(X_{g}+0.9s,Y_{g}+0.5s\right),\left(X_{g}+0.6s,Y_{g}-0.9s\right),\left(X_{g}-0.4s,Y_{g}-1.2s\right)\right)
+\left(X_{g}-0.2s+1.1st,Y_{g}+1.1s-0.6st\right)
+\operatorname{polygon}\left(\left(-17,-10\right),\left(-17,-5.1\right),\left(-15.6,-5.3\right),\left(-14.4,-5\right),\left(-12.6,-5.25\right),\left(-11,-5.15\right),\left(-9.4,-5.3\right),\left(-8.1,-5.25\right),\left(-7.2,-5.4\right),\left(-7.45,-5.9\right),\left(-8.2,-6.3\right),\left(-8,-6.9\right),\left(-8.9,-7.5\right),\left(-8.7,-8.2\right),\left(-9.6,-10\right)\right)
+\left[\left(-9.4,-5.3\right),\left(-9.25,-5.29\right),\left(-9.05,-5.28\right),\left(-8.81,-5.27\right),\left(-8.55,-5.25\right),\left(-8.31,-5.25\right),\left(-8.1,-5.25\right),\left(-7.91,-5.26\right),\left(-7.73,-5.27\right),\left(-7.55,-5.29\right),\left(-7.4,-5.32\right),\left(-7.28,-5.35\right),\left(-7.2,-5.4\right),\left(-7.17,-5.46\right),\left(-7.18,-5.54\right),\left(-7.22,-5.63\right),\left(-7.29,-5.73\right),\left(-7.37,-5.82\right),\left(-7.45,-5.9\right),\left(-7.56,-5.97\right),\left(-7.7,-6.03\right),\left(-7.85,-6.09\right),\left(-8,-6.16\right),\left(-8.12,-6.22\right),\left(-8.2,-6.3\right),\left(-8.21,-6.39\right),\left(-8.16,-6.49\right),\left(-8.09,-6.59\right),\left(-8.02,-6.69\right),\left(-7.98,-6.8\right),\left(-8,-6.9\right),\left(-8.1,-7\right),\left(-8.26,-7.1\right),\left(-8.45,-7.19\right),\left(-8.64,-7.29\right),\left(-8.8,-7.39\right),\left(-8.9,-7.5\right),\left(-8.92,-7.6\right),\left(-8.87,-7.69\right),\left(-8.8,-7.77\right),\left(-8.73,-7.88\right),\left(-8.68,-8.02\right),\left(-8.7,-8.2\right),\left(-8.8,-8.46\right),\left(-8.95,-8.79\right),\left(-9.14,-9.14\right),\left(-9.33,-9.49\right),\left(-9.49,-9.79\right),\left(-9.6,-10\right)\right]
+\operatorname{polygon}\left(\left(-8.45,-3.62\right),\left(-8.42,-3.63\right),\left(-8.38,-3.64\right),\left(-8.35,-3.66\right),\left(-8.31,-3.69\right),\left(-8.29,-3.72\right),\left(-8.27,-3.75\right),\left(-8.26,-3.78\right),\left(-8.27,-3.82\right),\left(-8.27,-3.86\right),\left(-8.28,-3.9\right),\left(-8.29,-3.94\right),\left(-8.28,-3.98\right),\left(-8.26,-4.02\right),\left(-8.23,-4.06\right),\left(-8.2,-4.1\right),\left(-8.17,-4.14\right),\left(-8.14,-4.19\right),\left(-8.12,-4.25\right),\left(-8.11,-4.32\right),\left(-8.1,-4.4\right),\left(-8.1,-4.48\right),\left(-8.1,-4.57\right),\left(-8.1,-4.66\right),\left(-8.1,-4.75\right),\left(-8.09,-4.84\right),\left(-8.08,-4.94\right),\left(-8.06,-5.04\right),\left(-8.05,-5.13\right),\left(-8.06,-5.21\right),\left(-8.08,-5.27\right),\left(-8.13,-5.3\right),\left(-8.19,-5.31\right),\left(-8.27,-5.31\right),\left(-8.35,-5.3\right),\left(-8.43,-5.29\right),\left(-8.5,-5.28\right),\left(-8.55,-5.27\right),\left(-8.6,-5.27\right),\left(-8.64,-5.26\right),\left(-8.69,-5.24\right),\left(-8.74,-5.22\right),\left(-8.8,-5.2\right),\left(-8.88,-5.16\right),\left(-8.96,-5.12\right),\left(-9.06,-5.07\right),\left(-9.16,-5.02\right),\left(-9.26,-4.98\right),\left(-9.35,-4.95\right),\left(-9.45,-4.95\right),\left(-9.58,-4.97\right),\left(-9.7,-4.99\right),\left(-9.8,-5.02\right),\left(-9.87,-5.03\right),\left(-9.9,-5.02\right),\left(-9.86,-4.98\right),\left(-9.78,-4.93\right),\left(-9.66,-4.86\right),\left(-9.53,-4.79\right),\left(-9.4,-4.72\right),\left(-9.3,-4.65\right),\left(-9.21,-4.59\right),\left(-9.13,-4.53\right),\left(-9.05,-4.47\right),\left(-8.98,-4.41\right),\left(-8.91,-4.36\right),\left(-8.85,-4.3\right),\left(-8.8,-4.25\right),\left(-8.76,-4.19\right),\left(-8.73,-4.14\right),\left(-8.7,-4.09\right),\left(-8.68,-4.05\right),\left(-8.66,-4\right),\left(-8.65,-3.95\right),\left(-8.65,-3.91\right),\left(-8.66,-3.86\right),\left(-8.67,-3.82\right),\left(-8.67,-3.78\right),\left(-8.66,-3.75\right),\left(-8.64,-3.72\right),\left(-8.6,-3.69\right),\left(-8.57,-3.66\right),\left(-8.53,-3.64\right),\left(-8.49,-3.63\right)\right)
+\left[\left(-8.45,-3.62\right),\left(-8.43,-3.63\right),\left(-8.4,-3.65\right),\left(-8.36,-3.67\right),\left(-8.32,-3.69\right),\left(-8.29,-3.72\right),\left(-8.27,-3.75\right),\left(-8.26,-3.78\right),\left(-8.27,-3.82\right),\left(-8.27,-3.86\right),\left(-8.28,-3.9\right),\left(-8.29,-3.94\right),\left(-8.28,-3.98\right),\left(-8.26,-4.02\right),\left(-8.23,-4.06\right),\left(-8.2,-4.1\right),\left(-8.17,-4.14\right),\left(-8.14,-4.19\right),\left(-8.12,-4.25\right),\left(-8.11,-4.32\right),\left(-8.1,-4.4\right),\left(-8.1,-4.49\right),\left(-8.1,-4.57\right),\left(-8.1,-4.66\right),\left(-8.1,-4.75\right),\left(-8.1,-4.84\right),\left(-8.09,-4.94\right),\left(-8.09,-5.03\right),\left(-8.09,-5.12\right),\left(-8.08,-5.2\right),\left(-8.08,-5.25\right)\right]
+\left[\left(-8.7,-4.05\right),\left(-8.74,-4.04\right),\left(-8.79,-4.03\right),\left(-8.85,-4.01\right),\left(-8.91,-4\right),\left(-8.98,-3.99\right),\left(-9.05,-4\right),\left(-9.12,-4.02\right),\left(-9.19,-4.06\right),\left(-9.27,-4.11\right),\left(-9.34,-4.15\right),\left(-9.42,-4.18\right),\left(-9.5,-4.2\right),\left(-9.58,-4.19\right),\left(-9.66,-4.16\right),\left(-9.75,-4.13\right),\left(-9.83,-4.09\right),\left(-9.92,-4.06\right),\left(-10,-4.05\right),\left(-10.09,-4.07\right),\left(-10.19,-4.1\right),\left(-10.28,-4.14\right),\left(-10.37,-4.19\right),\left(-10.45,-4.22\right),\left(-10.5,-4.25\right)\right]
